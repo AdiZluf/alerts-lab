@@ -2,7 +2,7 @@ import type { AlertDetailsProps } from "../types/alertsProps.types";
 import { SeverityBadge } from "./SeverityBadge";
 
 export function AlertDetails({alert, onClose}: AlertDetailsProps) {
-    if(!alert){
+    if( !alert ){
         return null;
     }
     return (
